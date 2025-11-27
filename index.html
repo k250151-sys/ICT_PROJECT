@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Semester Portfolio - Bushra Batool</title>
+
+    <style>
+
+        /* Color of the portfolio */
+
+        :root {
+            --primary-color: #50aebf;   
+            --secondary-color: #257892c6; 
+            --background-color: #f5f7f8; 
+            --card-color: #f9f7fa;
+            --text-color: #1F1B2E;
+        }
+
+        html { scroll-behavior: smooth; font-family: sans-serif; }
+
+        body { background-color: var(--background-color); color: var(--text-color); margin: 0; padding-top: 5rem; }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 1rem; }
+        .section-padding { padding: 4rem 0; }
+        
+        h2 {
+            font-size: 2.25rem; font-weight: bold; margin-bottom: 2rem;
+            border-bottom: 3px solid var(--primary-color); padding-bottom: 0.5rem;
+            display: inline-block; color: var(--secondary-color);
+        }
+
+        /* Fixed Header (About, eduactio, experience, skill n contact ) */
+
+        header {
+            position: fixed; top: 0; left: 0; width: 100%;
+            background-color: var(--secondary-color);
+            z-index: 50; padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .nav-links { display: flex; gap: 1.5rem; }
+        .nav-link {
+            color: rgb(255, 253, 253); text-decoration: none; font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover { color: var(--primary-color); }
+
+        .card {
+            background-color: var(--card-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1rem;
+        }
+        .skill-item {
+            background-color: var(--card-color);
+            padding: 1rem;
+            border-radius: 4px;
+            border: 1px solid var(--primary-color);
+            text-align: center;
+        }
+        .skill-item p:first-child { color: var(--primary-color); font-weight: bold; }
+
+        
+        .timeline {
+            padding-left: 1.5rem; border-left: 3px solid var(--primary-color);
+        }
+
+        .timeline-item { margin-bottom: 2rem; position: relative; }
+        .timeline-item::before {
+            content: '•'; position: absolute; left: -18px;
+            font-size: 2rem; color: var(--primary-color);
+        }
+
+        
+        .contact-form-container {
+            background-color: var(--card-color);
+            padding: 2rem; border-radius: 8px; max-width: 400px; margin: 0 auto;
+        }
+
+        input, textarea {
+            width: 100%; padding: 0.75rem; margin-bottom: 1rem;
+            border: 1px solid #f9f7f7; border-radius: 4px;
+        }
+
+        button {
+            width: 100%; padding: 0.75rem; background-color: var(--primary-color);
+            color: rgb(255, 253, 253); border: none; border-radius: 4px;
+            cursor: pointer; font-weight: bold; transition: background 0.3s;
+        }
+
+        button:hover { background-color: var(--secondary-color); }
+
+        footer { background-color: var(--secondary-color); padding: 1.5rem 0; color: white; text-align: center; }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <a href="#about" style="font-size:1.5rem; color:white; font-weight:bold; text-decoration:none;">My Portfolio</a>
+        <div class="nav-links">
+
+            <a href="#about" class="nav-link">About</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#contact" class="nav-link">Contact</a>
+
+        </div>
+    </nav>
+</header>
+
+
+<main>
+    <section id="about" class="section-padding" style="background-color:#b9f3f8;">
+        <div class="container">
+            <h2>About Me 📜</h2>
+            <p>Hello! I'm <h1 class="name-style">Bushra Batool</h1>
+A first semester student, passionate about technology and learning how things work. I'm currently focused on building a logical understanding in my studies and exploring web development with HTML, CSS and JavaScript.
+            </p> 
+
+            <p style="font-size:1.1rem; line-height:1.6;">
+                    I enjoy solving problems and am constantly looking for new challenges to improve my skills. This portfolio is my first step into the world of web design, showcasing my progress and potential.
+            </p>
+        </div>
+    </section>
+
+    <section id="education" class="section-padding">
+        <div class="container">
+            <h2>Education 🎓</h2>
+
+            <div class="card">
+                <h3>STUDENT AT FAST-NU</h3>
+                <p>BsAI | First Semester</p>
+                <p style="margin-top:0.75rem;">
+                        Currently enrolled in the BsAI program, focusing on core subjects like Programming Fundamental, Calculus, and Applied Physics. Eager to specialize in software development and data analysis.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>High School</h3>
+                <p>Govt. Degree College Gulshan-e-Iqbal | 2025</p>
+                <p style="margin-top:0.75rem;">
+                        Completed studies as a Pre-Engineering Student. Developing analytical and problem-solving skills which now serve as a basis for technical learning.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="section-padding" style="background-color:#b9f3f8;">
+        <div class="container">
+            <h2>Skills 💡</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-item"><p>C language</p>
+                    <p>Advance</p></div>
+
+                <div class="skill-item"><p>HTML</p>
+                    <p>Structure</p>
+                </div>
+
+                <div class="skill-item"><p>CSS</p>
+                    <p>Styling & Layout</p>
+                </div>
+
+                <div class="skill-item"><p>JavaScript</p>
+                    <p>Basic Interactivity</p>
+                </div>
+
+                <div class="skill-item"><p>C++ language</p>
+                    <p>Basics</p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <h2>Experience 👜</h2>
+             <div class="timeline">
+                <div class="timeline-item">
+
+                    <div class="card">
+
+                        <h3>Programming Course</h3>
+                        <ul>
+                            <li>Completed 15+ labs in C.</li>
+                            <li>Applied logical reasoning to solve basic algorithmic problems like sorting and searching..</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="section-padding" style="background-color:#b9f3f8;">
+        <div class="container">
+
+            <h2>Contact Me ☎️</h2>
+
+            <div class="contact-form-container">
+               
+                <form id="contactForm">
+
+                    <label>Name</label>
+                    <input type="text" id="name" required>
+
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+
+                    <label>Message</label>
+                    <textarea id="message" required></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+                
+                <p
+                 id="formStatus" style="text-align:center; font-weight:bold;            margin-top:1rem;">
+                </p>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+
+<footer>
+    <div class="container">
+
+        <p>&copy; 2025 Bushra Batool. Portfolio Project.</p>
+    </div>
+</footer>
+
+<!-- Simple JavaScript -->
+<script>
+    // Simple message display instead of alert
+    const form = document.getElementById("contactForm");
+    const status = document.getElementById("formStatus");
+
+    
+    form.addEventListener("submit", function(event)
+     {
+        event.preventDefault();
+        status.textContent = "Message sent successfully ✅. Thank you!";
+        status.style.color = "green";
+        form.reset();
+    });
+
+</script>
+
+</body>
+</html>
